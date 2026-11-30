@@ -6,8 +6,8 @@
 <div align="center">
 
   
-## Hi! I'm Amina 👋
-Interested in uncovering biological signals hidden within genomic and transcriptomic data
+## Hi!  👋
+I'm Amina, interested in uncovering biological signals hidden within genomic and transcriptomic data
 
 
 <div align="center">
