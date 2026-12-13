@@ -68,11 +68,11 @@ I'm Amina, interested in uncovering biological signals hidden within genomic and
    
 2. Microarray Differential Expression Analysis https://github.com/amamina/GeneExpression_MicroArray_Analysis
 
-3. Variant Pathogenicity Prediction https://github.com/amamina/Variant-Interpretation-Algorithms
+3. FAS Gene In Silico Analysis https://github.com/amamina/Fas-221
 
-5. FAS Gene In Silico Analysis https://github.com/amamina/Fas-221
+4. Variant Pathogenicity Prediction https://github.com/amamina/Variant-Interpretation-Algorithms
 
-5. VCF-Processing-Pipeline-R  https://github.com/amamina/VCF-Processing-Pipeline-R
+5. VCF to .xlsx-R  https://github.com/amamina/VCF-Processing-Pipeline-R
 
 </div>
 
